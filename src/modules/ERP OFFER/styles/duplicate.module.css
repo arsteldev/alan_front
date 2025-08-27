@@ -1,0 +1,40 @@
+.button__cont {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  width: 100%;
+  padding: 0 20px;
+  margin-top: 10px;
+  box-sizing: border-box;
+}
+
+.btn__item {
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  width: 100%;
+  cursor: pointer;
+  margin: 10px auto;
+}
+
+.btn__item:hover {
+  border: 1px solid #253e5d;
+}
+
+.btn__item__text {
+  margin-left: 20px;
+}
+
+.header {
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+  font-size: 18px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+}

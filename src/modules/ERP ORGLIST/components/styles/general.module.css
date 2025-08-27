@@ -1,0 +1,110 @@
+.main__container {
+  width: 100%;
+  max-width: 800px;
+  padding: 0 20px 150px 20px;
+  box-sizing: border-box;
+}
+.properties__item_span {
+  width: 240px;
+  font-size: 14px;
+  height: 24px;
+  line-height: 24px;
+  text-align: left;
+  padding-right: 10px;
+  padding-left: 5px;
+  color: #7f7f7f;
+}
+.parent__box{
+  margin-left: -5px;
+  padding: 5px 0;
+}
+.btn__container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  margin: 20px 0;
+}
+.header_of_tableprops {
+  margin: 0;
+}
+.btn_of_add_props {
+  text-align: right;
+  margin: 5px 15px 5px 0;
+}
+.span__propsname {
+  padding-left: 7px;
+}
+.span__propstitle {
+  /*    color: #a4a4a4;
+    padding-left: 10px;
+    width: 100%;*/
+}
+.span__number_rows {
+  color: #858585;
+  font-weight: 400;
+  font-size: 14px;
+}
+.slct__passport {
+  font-size: 12px;
+  margin: -10px 0;
+  font-weight: 600 !important;
+  width: 100%;
+  color: #3d3d3d;
+}
+.slct__passport span {
+  font-weight: 600 !important;
+}
+.inpt__passport {
+  font-weight: 600 !important;
+  color: #1676fd;
+  font-size: 14px;
+}
+.inpt__passport span {
+  font-weight: 600 !important;
+}
+.ant-table-cell {
+  border-bottom: 0 !important;
+}
+.parent__add__btn {
+  text-align: right;
+  margin-right: 5px;
+  padding: 4px 0;
+  /*    margin: 10px -10px 0 0;
+    font-size: 20px;
+    color: #8f8f8f;
+    width: 50px;*/
+}
+.parent__add__btn:hover {
+  /*    color: #64a5fd;*/
+}
+.contact__persons__table {
+  margin-bottom: 40px;
+  /*    box-shadow:  0px 5px 10px 4px rgba(34, 60, 80, 0.2);*/
+  padding: 10px;
+  box-sizing: border-box;
+  margin-top: -14px;
+}
+.contact__persons__table__header {
+  font-weight: 600;
+  font-size: 14px;
+  color: #8f8f8f;
+  text-align: left;
+  padding-bottom: 10px;
+}
+.content__cont {
+  /*   // box-shadow:  0px 5px 10px 4px rgba(34, 60, 80, 0.2);*/
+  padding: 0 20px 50px 20px !important;
+  min-height: calc(100vh - 400px);
+  margin-bottom: 200px;
+  background: #fff;
+}
+.approve__contact__btn {
+  position: absolute;
+  display: block;
+  right: -250px;
+  bottom: 8px;
+}

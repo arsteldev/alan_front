@@ -1,0 +1,74 @@
+:root {
+  --table-text--1: 10px;
+}
+
+html{
+  max-height: 100vh;
+  overflow: hidden;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto", sans-serif !important;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+
+
+/*  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu",
+    "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -ms-overflow-style: none;*/
+}
+body::-webkit-scrollbar {
+  width: 0;
+}
+code {
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+/*.ant-select-selection-item, .ant-input, .ant-input-number, .ant-input-number-input {
+  font-weight: 600 !important;
+}*/
+:where(.css-dev-only-do-not-override-5t2p8m).ant-table-wrapper
+  .ant-table.ant-table-bordered
+  > .ant-table-container {
+  border-inline-start: 0;
+}
+.table-row-light {
+  background-color: #ffffff;
+}
+.table-row-dark {
+  background-color: #f8f8f8;
+}
+.ant-table-cell {
+  padding: 5px!important; /* Устанавливает отступы внутри ячеек */
+  font-family: roboto, sans-serif;
+}
+.ant-table-cell span{
+  font-family: roboto, sans-serif;
+}
+.custom-columns {
+  padding: 2px 5px 2px 2px !important;
+
+}
+.custom-columns_alg_btm {
+/*  vertical-align: bottom;
+  bottom: 18px;*/
+  background: red;
+  width: 100%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: 100%;
+/*  margin-top: -10px;
+  max-height: 10px;
+  box-sizing: border-box;*/
+}
+.ant-table{
+  margin-inline: 0!important;
+}
+

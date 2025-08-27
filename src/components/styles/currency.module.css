@@ -1,0 +1,15 @@
+.currency__main {
+  width: 250px;
+}
+
+.currency_item__name {
+  font-size: 10px;
+  text-transform: uppercase;
+  color: #00000073;
+}
+.currency_item__text {
+  font-size: 10px;
+  text-transform: uppercase;
+  color: #00000073;
+  font-weight: bold;
+}

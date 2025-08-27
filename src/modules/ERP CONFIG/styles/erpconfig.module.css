@@ -1,0 +1,90 @@
+.main__container{
+    margin-top: 150px;
+}
+.curator__date{
+    font-size: 14px;
+
+}
+.curator__id{
+    font-size: 14px;
+    font-weight: bold;
+}
+.curator__org__name{
+    font-size: 14px;
+
+}
+.header__passport {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    height: 50px;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+.menu_action{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+}
+.menu_action__btn{
+    margin: 5px;
+    width: 100px;
+
+}
+.table__log{
+    margin: 50px 0;
+}
+.update__btn__cont{
+    margin-top: 20px;
+    width: 100%;
+    text-align: right;
+}
+.header__config{
+    width: 100%;
+    font-weight: 600;
+    text-align: left;
+    padding-left: 4px;
+    margin: 20px 0;
+}
+.header__passport__title {
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #000;
+    font-size: 14px;
+}
+.header__passport__title__1 {
+    margin: 0 10px;
+}
+.header__passport__title__2 {
+    margin-right: 10px;
+}
+.menu__header {
+    display: flex;
+    padding: 0 20px;
+    margin: 10px 0 0 0;
+}
+.menu__passport {
+    width: 250px;
+    text-align: left;
+}
+.passport {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    width: 100vw;
+}
+.content__passport {
+    width: calc(100vw - 250px);
+    padding: 20px;
+    box-sizing: border-box;
+    max-width: 1200px;
+}
+.section__header {
+    /*    text-align: left;*/
+    /*    padding-left: 20px;
+      margin: 0 auto 10px;*/
+    font-weight: 600;
+}

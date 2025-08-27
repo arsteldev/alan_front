@@ -1,0 +1,240 @@
+.main__container {
+    user-select: none;
+    margin: 120px auto 0;
+    max-width: 1920px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-bottom: 50px;
+
+}
+
+.main__label {
+    padding: 5px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #757575;
+}
+
+.main__sublabel {
+    padding: 5px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #757575;
+    margin-bottom: 50px;
+}
+
+.header__passport_left {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: flex-end;
+    align-items: flex-end;
+    justify-content: flex-start;
+}
+
+.header__passport_right {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: center;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.curators_btn {
+    background-color: #1d1e32; /* светлый кремовый — контраст с фоном */
+    color: #fdfdfd; /* цвет текста — совпадает с фоном для контраста */
+    border-radius: 5px; /* скруглённые углы */
+    padding: 4px 12px; /* внутренние отступы */
+    font-size: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    border: 1px solid #ccc;
+    margin-right: 10px;
+}
+.curators_btn:hover {
+  background-color: #b63b06; /* светлый кремовый — контраст с фоном */
+  color: #fdfdfd; /* цвет текста — совпадает с фоном для контраста */
+  border: 1px solid #fff;
+}
+.button {
+    background-color: #1d1e32; /* светлый кремовый — контраст с фоном */
+    color: #fdfdfd; /* цвет текста — совпадает с фоном для контраста */
+    border-radius: 4px; /* скруглённые углы */
+    padding: 6px 12px; /* внутренние отступы */
+    font-size: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin: 0 5px;
+    margin-top: 5px;
+}
+
+.button:hover {
+    background-color: #faf5bf; /* чуть более тёмный кремовый при наведении */
+    color: #1d1e32;
+
+}
+
+.btn__cont {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: space-around;
+}
+
+.button:active {
+    background-color: #AFAE9F; /* ещё темнее при клике */
+
+}
+
+.header__passport {
+    position: fixed;
+    z-index: 99;
+    top: 125px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 40px;
+    box-sizing: border-box;
+    color: #ccc;
+    background: #1D1E33;
+    padding: 10px 20px;
+    max-width: 1920px;
+
+}
+
+.header__passport__title_0 {
+    text-transform: uppercase;
+    font-size: 14px;
+    color: #fff;
+    margin-right: 5px;
+}
+
+.header__passport__title {
+    text-transform: uppercase;
+    font-size: 14px;
+    color: #2dcb21;
+    margin-right: 5px;
+}
+
+.header__passport__title__1 {
+    margin: 0 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: flex-start;
+    align-items: flex-start;
+    width: 50%;
+}
+
+.header__passport__title__11 {
+    text-transform: uppercase;
+    color: #ccc;
+    margin-right: 5px;
+    font-size: 12px;
+}
+
+.header__passport__title__2 {
+    margin-right: 10px;
+    font-size: 12px;
+    padding-top: 2px;
+}
+
+.header__passport__title__2:hover {
+    color: #fff;
+}
+
+.menu__header {
+  display: flex;
+  padding: 0 20px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 165px;
+  width: 200px;
+  left: 50%;
+  z-index: 100;
+  border-radius: 0 0 10px 10px;
+  transform: translateX(-50%);
+  background: #1d1e32;
+  border-top: 1px solid #ffffff;
+}
+.menu__passport__savebtn:hover{
+    color: #42e615;
+}
+.menu__passport__savebtn{
+    color: #fff;
+}
+.menu__passport__savebtn_d{
+    color: #1d1e32;
+}
+.menu__passport__savebtn_d:hover{
+    color: #1d1e32;
+}
+.menu__passport {
+    width: 250px;
+    padding-top: 60px;
+    text-align: left;
+    background: #fbf7e2;
+    box-sizing: border-box;
+    min-height: calc(100vh - 100px) !important;
+    overflow: auto;
+
+}
+
+.header__passport_item_2 {
+    position: relative;
+    top: 0;
+}
+
+.header__passport__btn {
+    background: #fff;
+    padding: 4px 10px;
+    margin-right: 20px;
+    font-size: 12px;
+    color: red;
+    border-radius: 5px;
+    font-weight: 600;
+    min-width: 200px;
+}
+
+.header__passport__btn__2 {
+    background: #fff;
+    padding: 4px 10px;
+    margin-right: 20px;
+    font-size: 12px;
+    color: green;
+    border-radius: 5px;
+    font-weight: 600;
+    min-width: 200px;
+}
+
+.passport {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    width: 100vw;
+    height: calc(100vh - 100px);
+
+}
+
+.content__passport {
+    width: calc(100% - 220px);
+    box-sizing: border-box;
+    background: #eaeaea;
+    padding: 120px 20px 100px;
+    height: 100%;
+    overflow: auto;
+}
+
+.section__header {
+    /*    text-align: left;*/
+    /*    padding-left: 20px;
+      margin: 0 auto 10px;*/
+    font-weight: 600;
+}

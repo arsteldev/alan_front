@@ -1,0 +1,27 @@
+.container {
+  width: 250px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-content: flex-end;
+  justify-content: flex-end;
+  padding-right: 10px;
+  max-width: 1920px;
+  overflow: hidden;
+}
+
+.role {
+  font-size: 12px;
+  padding: 0 10px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+.tag {
+  cursor: pointer;
+  display: inline-block;
+  padding: 0 1px;
+}
